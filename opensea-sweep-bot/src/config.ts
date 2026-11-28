@@ -193,6 +193,7 @@ export const GAME_SLUGS: Record<string, string> = {
   // HV-MTL Scrapyard family: each game has its own route under the family page.
   '0x4992ad0cbc2b6320d8986b5a5d995125bf4ad95d': 'hv-mtl-scrapyard/forge',
   '0xea5d612ed6a02bde185cd9dfec49bc8b257c694c': 'hv-mtl-scrapyard/crusher',
+  '0x4ef4ed3bba5cbf865d5d1d513806ae8b3ca7ef4b': 'hv-mtl-scrapyard/magnet',
 };
 
 // Games tracked in GAME_NAMES (listener + Supabase) but excluded from big-win
@@ -262,9 +263,11 @@ export const GAME_NAMES: Record<string, string> = {
   '0x47be809fa2e4a903c1103456c5b1a00fa8057018': 'Glitch Flight',
   '0x09e9ff71fd5924bf9f05b8394384c2b85f174fb4': 'Frenchies: Ticket to the Afterparty',
   '0x4bf6170afda740bce241f44d7509196236d27975': 'Bad Luck 13',
-  // GameEnded.payout for both counts each AMP capsule at its price (owner accepted 2026-11-19).
+  // GameEnded.payout for every Scrapyard game counts each AMP capsule (Magnet: each Vault crate) at its price
+  // (owner accepted 2026-11-19).
   '0x4992ad0cbc2b6320d8986b5a5d995125bf4ad95d': 'HV-MTL Scrapyard: Scrap Forge',
   '0xea5d612ed6a02bde185cd9dfec49bc8b257c694c': 'HV-MTL Scrapyard: Scrap Crusher',
+  '0x4ef4ed3bba5cbf865d5d1d513806ae8b3ca7ef4b': 'HV-MTL Scrapyard: Scrap Magnet',
 };
 
 // Win tweet template. Placeholders: {playerDisplay}, {payout}, {currency}, {gameName}, {buyIn}, {multiplier}
